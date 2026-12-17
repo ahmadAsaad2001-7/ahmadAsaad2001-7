@@ -20,4 +20,3 @@
     </td>
   </tr>
 </table>
-`C#` · `.NET` · `Vue` · `Nuxt` · `Go` · `PostgreSQL`
