@@ -2,11 +2,7 @@
   <img src="https://raw.githubusercontent.com/ahmadAsaad2001-7/ahmadAsaad2001-7/main/assets/profile-banner.svg" alt="Original pixel-art space banner reading Ahmad Asaad — building practical software" width="100%">
 </div>
 
-<p align="center">
-  Practical software for legal workflows and healthcare
-</p>
-
-## 🕹️ Choose a mission
+## 🕹️ Mission select
 
 <table>
   <tr>
@@ -24,8 +20,4 @@
     </td>
   </tr>
 </table>
-
-## ⚙️ Loadout
-
-`C#` · `.NET` · `Vue` · `Nuxt` · `Go` · `PostgreSQL`
 `C#` · `.NET` · `Vue` · `Nuxt` · `Go` · `PostgreSQL`
